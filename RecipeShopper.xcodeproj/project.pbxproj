@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0CE1BC7E2EDBD13E00E2A440 /* Inject in Frameworks */ = {isa = PBXBuildFile; productRef = 0CE1BC7D2EDBD13E00E2A440 /* Inject */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		0CE1BC6E2EDBCFB900E2A440 /* RecipeShopper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RecipeShopper.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0CE1BC7E2EDBD13E00E2A440 /* Inject in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = RecipeShopper;
 			packageProductDependencies = (
+				0CE1BC7D2EDBD13E00E2A440 /* Inject */,
 			);
 			productName = RecipeShopper;
 			productReference = 0CE1BC6E2EDBCFB900E2A440 /* RecipeShopper.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 0CE1BC652EDBCFB900E2A440;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0CE1BC7C2EDBD13E00E2A440 /* XCRemoteSwiftPackageReference "Inject" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 0CE1BC6F2EDBCFB900E2A440 /* Products */;
 			projectDirPath = "";
@@ -345,6 +354,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0CE1BC7C2EDBD13E00E2A440 /* XCRemoteSwiftPackageReference "Inject" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/krzysztofzablocki/Inject.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.5.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0CE1BC7D2EDBD13E00E2A440 /* Inject */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0CE1BC7C2EDBD13E00E2A440 /* XCRemoteSwiftPackageReference "Inject" */;
+			productName = Inject;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 0CE1BC662EDBCFB900E2A440 /* Project object */;
 }

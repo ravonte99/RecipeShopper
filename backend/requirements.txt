@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+recipe-scrapers
+openai
+python-dotenv
+

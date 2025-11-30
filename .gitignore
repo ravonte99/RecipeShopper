@@ -1,0 +1,17 @@
+# Swift / Xcode
+.DS_Store
+*.swp
+*.xcuserstate
+project.xcworkspace/
+xcuserdata/
+DerivedData/
+.build/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.pytest_cache/
+

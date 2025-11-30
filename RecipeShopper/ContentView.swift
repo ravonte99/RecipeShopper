@@ -8,14 +8,29 @@
 import SwiftUI
 
 struct ContentView: View {
+    @StateObject private var appState = AppState()
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView {
+            PlanView()
+                .environmentObject(appState)
+                .tabItem {
+                    Label("Plan", systemImage: "calendar")
+                }
+            
+            ShopView()
+                .environmentObject(appState)
+                .tabItem {
+                    Label("Shop", systemImage: "cart")
+                }
+            
+            SettingsView()
+                .environmentObject(appState)
+                .tabItem {
+                    Label("Settings", systemImage: "gear")
+                }
         }
-        .padding()
+        .accentColor(.blue)
     }
 }
 
