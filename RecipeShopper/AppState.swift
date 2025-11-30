@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import Combine
 
 class AppState: ObservableObject {
     @Published var meals: [String: [Meal]] = [

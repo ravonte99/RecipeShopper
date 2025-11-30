@@ -7,7 +7,7 @@
 
 import Foundation
 
-class APIService: ObservableObject {
+class APIService {
     static let shared = APIService()
     
     // Replace with your local IP if testing on device, or localhost if simulator
